@@ -226,6 +226,9 @@ MP3 bitrates are available up to 320 kbps, capped at the available source qualit
 **Does it write metadata and cover art into the MP3?**
 Yes. Available title, artist, album, release, ISRC, copyright, label, and cover artwork information is written into the MP3 tags.
 
+**What do Track details and Track insights show?**
+Track details show song metadata such as album, artist, duration, genre, release date, ISRC, label, copyright, and Spotify plays when available. Track insights show key, tempo, time signature, popularity, and audio feature bars such as acousticness, danceability, energy, instrumentalness, liveness, speechiness, valence, and loudness when available.
+
 **Can I download a playlist or album?**
 You can browse public albums and playlists and download supported tracks. Some tracks may be unavailable individually.
 
