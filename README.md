@@ -117,6 +117,49 @@ The track view shows artwork, album, artist, duration, genre, release date, ISRC
   </tr>
 </table>
 
+### Play preview
+
+Press **Play preview** on a track, or click any song in an album or playlist, to open the mini player. The player shows the cover art, title, artist, playback progress, pause and resume controls, and a close button. Album and playlist previews can continue to the next track when one preview ends.
+
+#### Track preview
+
+<table>
+  <tr>
+    <td width="70%"><img src="screenshots/spotify-track-preview-desktop.png" alt="SPNKDL Spotify track preview playing on desktop with the mini player showing cover art, title, artist, and progress" width="100%" /></td>
+    <td width="30%"><img src="screenshots/spotify-track-preview-mobile-iphone-18-pro-max.png" alt="SPNKDL Spotify track preview playing on mobile with the mini player showing cover art, title, artist, and progress" width="100%" /></td>
+  </tr>
+  <tr>
+    <td align="center">Track preview player on desktop</td>
+    <td align="center">Track preview player on mobile</td>
+  </tr>
+</table>
+
+#### Album preview
+
+<table>
+  <tr>
+    <td width="70%"><img src="screenshots/spotify-album-preview-desktop.png" alt="SPNKDL Spotify album preview playing after clicking a track on desktop with the selected track highlighted and mini player visible" width="100%" /></td>
+    <td width="30%"><img src="screenshots/spotify-album-preview-mobile-iphone-18-pro-max.png" alt="SPNKDL Spotify album preview playing after clicking a track on mobile with the selected track highlighted and mini player visible" width="100%" /></td>
+  </tr>
+  <tr>
+    <td align="center">Album track preview on desktop</td>
+    <td align="center">Album track preview on mobile</td>
+  </tr>
+</table>
+
+#### Playlist preview
+
+<table>
+  <tr>
+    <td width="70%"><img src="screenshots/spotify-playlist-preview-desktop.png" alt="SPNKDL Spotify playlist preview playing after clicking a track on desktop with the selected track highlighted and mini player visible" width="100%" /></td>
+    <td width="30%"><img src="screenshots/spotify-playlist-preview-mobile-iphone-18-pro-max.png" alt="SPNKDL Spotify playlist preview playing after clicking a track on mobile with the selected track highlighted and mini player visible" width="100%" /></td>
+  </tr>
+  <tr>
+    <td align="center">Playlist track preview on desktop</td>
+    <td align="center">Playlist track preview on mobile</td>
+  </tr>
+</table>
+
 ## Spotify Downloader features
 
 <p>
@@ -126,6 +169,7 @@ The track view shows artwork, album, artist, duration, genre, release date, ISRC
 - **Search Spotify:** search for tracks, artists, albums, and playlists directly inside the page.
 - **Paste a public link:** paste a public Spotify track, album, or playlist URL if you already have one.
 - **Browse public albums and playlists:** open a public album or playlist, preview the track list, and choose supported tracks.
+- **Play preview:** press Play preview on a track or click any song in an album or playlist to open a mini player with cover art, title, artist, progress, pause and resume controls, and a close button.
 - **Track information and artwork:** view titles, artists, album details, release information, and cover art.
 - **Tagged MP3 downloads:** supported tracks are prepared as MP3 files with available metadata written to the file.
 - **MP3 bitrate options:** choose MP3 bitrates up to 320 kbps. The output is capped at the available source audio quality.
@@ -139,13 +183,15 @@ The track view shows artwork, album, artist, duration, genre, release date, ISRC
 2. Search for a track, artist, album, or playlist, or paste a public Spotify link.
 3. Choose a matching result from the search list. Tracks, albums, and playlists are grouped separately.
 4. Review the track information, artwork, and available tracks. For an album or playlist, use the track list and download the tracks you need.
-5. Choose a supported track and MP3 bitrate from the available options.
-6. Download the tagged MP3 file.
+5. Press **Play preview** on a track or click any song in an album or playlist to play a short preview in the mini player. You can pause, resume, move the progress bar, or close the player.
+6. Choose a supported track and MP3 bitrate from the available options.
+7. Download the tagged MP3 file.
 
 ## Why use SPNKDL for Spotify links?
 
 - **Search or paste:** you do not have to leave the page to find a track or paste a link.
 - **Album and playlist browsing:** public collections can be browsed and supported tracks downloaded.
+- **Preview before download:** listen to short previews for tracks, albums, and playlists before saving an MP3.
 - **Metadata and artwork:** tags and cover art are included when the source provides them.
 - **Transparent quality:** bitrate options are shown clearly and capped at the source quality.
 - **No clutter:** no ads, popups, forced sign-ups, or app installs.
@@ -156,6 +202,7 @@ The track view shows artwork, album, artist, duration, genre, release date, ISRC
 - Works with public Spotify metadata and links.
 - Private, unavailable, or region-restricted tracks may not resolve.
 - Some playlist or album tracks may fail individually while other tracks still work.
+- Preview clips are shown when available. Some tracks may not offer a preview, and preview playback may vary by region.
 - SPNKDL is not a Spotify streaming client and is not affiliated with Spotify.
 - MP3 quality cannot exceed the source audio quality.
 
@@ -166,6 +213,9 @@ Yes. It is free, ad-free, and does not require an account.
 
 **Can I search for songs directly?**
 Yes. Search for tracks, artists, albums, or playlists, or paste a public Spotify link.
+
+**Can I play a preview before downloading?**
+Yes. Press Play preview on a track, or click any track in an album or playlist. A mini player appears with the cover art, title, artist, progress bar, pause and resume controls, and a close button. Previews are short clips and are available when the source provides one.
 
 **What audio format is produced?**
 Supported tracks are prepared as MP3 files with available metadata tags and artwork.
