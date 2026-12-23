@@ -67,30 +67,46 @@ These screenshots show the live SPNKDL Spotify downloader on desktop and mobile,
   </tr>
 </table>
 
-### Track metadata and tagged MP3 download
+### Track metadata, Track insights, and tagged MP3 download
 
 <table>
   <tr>
-    <td width="70%"><img src="screenshots/spotify-track.png" alt="SPNKDL Spotify track view with artwork, metadata, and tagged MP3 download" width="100%" /></td>
-    <td width="30%"><img src="screenshots/spotify-mobile-track-iphone-18-pro-max.png" alt="SPNKDL Spotify track view on mobile" width="100%" /></td>
+    <td width="70%"><img src="screenshots/spotify-track-details-desktop.png" alt="SPNKDL Spotify track view on desktop showing full track metadata, Track insights, MP3 output, and Download MP3 button" width="100%" /></td>
+    <td width="30%"><img src="screenshots/spotify-track-details-mobile-iphone-18-pro-max.png" alt="SPNKDL Spotify track view on mobile showing full track metadata, Track insights, MP3 output, and Download MP3 button" width="100%" /></td>
   </tr>
   <tr>
-    <td align="center">Track view on desktop</td>
-    <td align="center">Track view on mobile</td>
+    <td align="center">Track metadata and Track insights on desktop</td>
+    <td align="center">Track metadata and Track insights on mobile</td>
   </tr>
 </table>
 
+The track view shows artwork, album, artist, duration, genre, release date, ISRC, label, copyright, Spotify plays, Track insights, output details, and the Download MP3 button on both desktop and mobile.
+
 ### Album view
 
-<p align="center">
-  <img src="screenshots/spotify-album.png" alt="SPNKDL Spotify album view with artwork, metadata, track list, and download buttons" width="100%" />
-</p>
+<table>
+  <tr>
+    <td width="70%"><img src="screenshots/spotify-album.png" alt="SPNKDL Spotify album view on desktop with artwork, metadata, Album insights, track list, and download buttons" width="100%" /></td>
+    <td width="30%"><img src="screenshots/spotify-mobile-album-iphone-18-pro-max.png" alt="SPNKDL Spotify album view on mobile with Album insights, track list, and download buttons" width="100%" /></td>
+  </tr>
+  <tr>
+    <td align="center">Album view on desktop</td>
+    <td align="center">Album view on mobile</td>
+  </tr>
+</table>
 
 ### Playlist view
 
-<p align="center">
-  <img src="screenshots/spotify-playlist.png" alt="SPNKDL Spotify playlist view with playlist details, track list, and download buttons" width="100%" />
-</p>
+<table>
+  <tr>
+    <td width="70%"><img src="screenshots/spotify-playlist.png" alt="SPNKDL Spotify playlist view on desktop with playlist details, Playlist insights, track list, and download buttons" width="100%" /></td>
+    <td width="30%"><img src="screenshots/spotify-mobile-playlist-iphone-18-pro-max.png" alt="SPNKDL Spotify playlist view on mobile with Playlist insights, track list, and download buttons" width="100%" /></td>
+  </tr>
+  <tr>
+    <td align="center">Playlist view on desktop</td>
+    <td align="center">Playlist view on mobile</td>
+  </tr>
+</table>
 
 ## Spotify Downloader features
 
@@ -177,5 +193,10 @@ Only download content you own or have permission to use, and follow the terms of
 - SPNKDL Songlink: [https://spnkdl.qd.je/songlink/](https://spnkdl.qd.je/songlink/)
 - Feedback and contact: [https://spnkdl.qd.je/contact/](https://spnkdl.qd.je/contact/)
 - Support SPNKDL on Ko-fi: [https://ko-fi.com/SPNKDL](https://ko-fi.com/SPNKDL)
+
+## Other SPNKDL GitHub repos
+
+- [SPNKDL YouTube Downloader on GitHub](https://github.com/spnkrn/youtube-downloader)
+- [SPNKDL Songlink on GitHub](https://github.com/spnkrn/songlink)
 
 Built independently. Free, ad-free, and made for the browser.
