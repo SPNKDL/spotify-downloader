@@ -40,7 +40,7 @@ I originally created SPNKDL for personal use, and I decided to share it publicly
 
 ## Screenshots
 
-These screenshots show the live SPNKDL Spotify downloader on desktop and mobile, including search, a single track, an album, and a playlist. Mobile screenshots use an iPhone 18 Pro Max screen size.
+These screenshots show the live SPNKDL Spotify downloader on desktop and mobile, including search, a single track, an album, and a playlist.
 
 ### Desktop and mobile homepage
 
