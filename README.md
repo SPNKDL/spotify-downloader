@@ -196,7 +196,7 @@ Only download content you own or have permission to use, and follow the terms of
 
 ## Other SPNKDL GitHub repos
 
-- [SPNKDL YouTube Downloader on GitHub](https://github.com/spnkrn/youtube-downloader)
-- [SPNKDL Songlink on GitHub](https://github.com/spnkrn/songlink)
+- [SPNKDL YouTube Downloader on GitHub](https://github.com/SPNKDL/youtube-downloader)
+- [SPNKDL Songlink on GitHub](https://github.com/SPNKDL/songlink)
 
 Built independently. Free, ad-free, and made for the browser.
