@@ -1,8 +1,31 @@
-# SPNKDL - Spotify to MP3 Downloader
+<p align="center">
+  <img src="assets/banner.png" alt="SPNKDL banner" width="100%" />
+</p>
 
-**Free, ad-free, browser-based Spotify to MP3 converter and downloader. Search Spotify or paste a public link to download supported tracks as tagged MP3 files up to 320 kbps. No account, no app, nothing to install.**
+<p align="center">
+  <a href="https://spnkdl.qd.je/spotify-downloader/"><img src="assets/logo.png" alt="SPNKDL logo" width="88" /></a>
+</p>
 
-[Try the SPNKDL Spotify Downloader](https://spnkdl.qd.je/spotify-downloader/) | [SPNKDL Home](https://spnkdl.qd.je/) | [SPNKDL Songlink](https://spnkdl.qd.je/songlink/)
+<h1 align="center">SPNKDL - Spotify to MP3 Downloader</h1>
+
+<p align="center">
+  <strong>Free, ad-free, browser-based Spotify to MP3 converter and downloader. Search Spotify or paste a public link to download supported tracks as tagged MP3 files up to 320 kbps. No account, no app, nothing to install.</strong>
+</p>
+
+<p align="center">
+  <a href="https://ko-fi.com/SPNKDL/goal?g=0"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fspnkdl.qd.je%2Fapi%2Fdonation-goal&amp;query=%24.percentage&amp;label=Ko-fi+goal&amp;suffix=%25&amp;color=ff5e5b&amp;style=for-the-badge&amp;logo=kofi" alt="Live Ko-fi goal progress from the SPNKDL donation API" /></a>
+  <a href="https://ko-fi.com/SPNKDL"><img src="https://img.shields.io/badge/Ko-fi-Support%20SPNKDL-ff5e5b?style=for-the-badge&amp;logo=kofi&amp;logoColor=white" alt="Support SPNKDL on Ko-fi" /></a>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Web-based-online-111111?style=for-the-badge" alt="Web-based online tool" />
+  <img src="https://img.shields.io/badge/Free-Ad--free-FF6B00?style=for-the-badge" alt="Free and ad-free" />
+  <img src="https://img.shields.io/badge/No%20sign--up-No%20install-111111?style=for-the-badge" alt="No sign-up or install" />
+</p>
+
+<p align="center">
+  <a href="https://spnkdl.qd.je/spotify-downloader/"><strong>Try the SPNKDL Spotify Downloader</strong></a> | <a href="https://spnkdl.qd.je/">SPNKDL Home</a> | <a href="https://spnkdl.qd.je/songlink/">SPNKDL Songlink</a>
+</p>
 
 ## About SPNKDL
 
@@ -12,7 +35,66 @@ The Spotify downloader is focused on public metadata, clear track information, a
 
 SPNKDL is a web-based, browser-based online tool. It is free and ad-free, with no sign-up, no account, and nothing to install.
 
+## Screenshots
+
+These screenshots show the live SPNKDL Spotify downloader on desktop and mobile, including search, a single track, an album, and a playlist.
+
+### Desktop and mobile homepage
+
+<table>
+  <tr>
+    <td width="70%"><img src="screenshots/spotify-desktop.png" alt="SPNKDL Spotify downloader homepage on desktop" width="100%" /></td>
+    <td width="30%"><img src="screenshots/spotify-mobile.png" alt="SPNKDL Spotify downloader homepage on mobile" width="100%" /></td>
+  </tr>
+  <tr>
+    <td align="center">Desktop homepage</td>
+    <td align="center">Mobile homepage</td>
+  </tr>
+</table>
+
+### Search Spotify tracks, albums, and playlists
+
+<table>
+  <tr>
+    <td width="70%"><img src="screenshots/spotify-search.png" alt="Spotify search results for tracks, albums, and playlists inside SPNKDL on desktop" width="100%" /></td>
+    <td width="30%"><img src="screenshots/spotify-mobile-search.png" alt="Spotify search results inside SPNKDL on mobile" width="100%" /></td>
+  </tr>
+  <tr>
+    <td align="center">Spotify search results on desktop</td>
+    <td align="center">Spotify search results on mobile</td>
+  </tr>
+</table>
+
+### Track metadata and tagged MP3 download
+
+<table>
+  <tr>
+    <td width="70%"><img src="screenshots/spotify-track.png" alt="SPNKDL Spotify track view with artwork, metadata, and tagged MP3 download" width="100%" /></td>
+    <td width="30%"><img src="screenshots/spotify-mobile-track.png" alt="SPNKDL Spotify track view on mobile" width="100%" /></td>
+  </tr>
+  <tr>
+    <td align="center">Track view on desktop</td>
+    <td align="center">Track view on mobile</td>
+  </tr>
+</table>
+
+### Album view
+
+<p align="center">
+  <img src="screenshots/spotify-album.png" alt="SPNKDL Spotify album view with artwork, metadata, track list, and download buttons" width="100%" />
+</p>
+
+### Playlist view
+
+<p align="center">
+  <img src="screenshots/spotify-playlist.png" alt="SPNKDL Spotify playlist view with playlist details, track list, and download buttons" width="100%" />
+</p>
+
 ## Spotify Downloader features
+
+<p>
+  <img src="assets/spotify.svg" alt="Spotify" height="28" />
+</p>
 
 - **Search Spotify:** search for tracks, artists, albums, and playlists directly inside the page.
 - **Paste a public link:** paste a public Spotify track, album, or playlist URL if you already have one.
@@ -28,9 +110,10 @@ SPNKDL is a web-based, browser-based online tool. It is free and ad-free, with n
 
 1. Open [https://spnkdl.qd.je/spotify-downloader/](https://spnkdl.qd.je/spotify-downloader/).
 2. Search for a track, artist, album, or playlist, or paste a public Spotify link.
-3. Review the track information, artwork, and available tracks.
-4. Choose a supported track and MP3 bitrate.
-5. Download the tagged MP3 file.
+3. Choose a matching result from the search list. Tracks, albums, and playlists are grouped separately.
+4. Review the track information, artwork, and available tracks. For an album or playlist, use the track list and download the tracks you need.
+5. Choose a supported track and MP3 bitrate from the available options.
+6. Download the tagged MP3 file.
 
 ## Why use SPNKDL for Spotify links?
 
