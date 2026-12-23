@@ -46,7 +46,7 @@ These screenshots show the live SPNKDL Spotify downloader on desktop and mobile,
 <table>
   <tr>
     <td width="70%"><img src="screenshots/spotify-desktop.png" alt="SPNKDL Spotify downloader homepage on desktop" width="100%" /></td>
-    <td width="30%"><img src="screenshots/spotify-mobile.png" alt="SPNKDL Spotify downloader homepage on mobile" width="100%" /></td>
+    <td width="30%"><img src="screenshots/spotify-mobile-iphone-18-pro-max.png" alt="SPNKDL Spotify downloader homepage on mobile" width="100%" /></td>
   </tr>
   <tr>
     <td align="center">Desktop homepage</td>
@@ -59,7 +59,7 @@ These screenshots show the live SPNKDL Spotify downloader on desktop and mobile,
 <table>
   <tr>
     <td width="70%"><img src="screenshots/spotify-search.png" alt="Spotify search results for tracks, albums, and playlists inside SPNKDL on desktop" width="100%" /></td>
-    <td width="30%"><img src="screenshots/spotify-mobile-search.png" alt="Spotify search results inside SPNKDL on mobile" width="100%" /></td>
+    <td width="30%"><img src="screenshots/spotify-mobile-search-iphone-18-pro-max.png" alt="Spotify search results inside SPNKDL on mobile" width="100%" /></td>
   </tr>
   <tr>
     <td align="center">Spotify search results on desktop</td>
@@ -72,7 +72,7 @@ These screenshots show the live SPNKDL Spotify downloader on desktop and mobile,
 <table>
   <tr>
     <td width="70%"><img src="screenshots/spotify-track.png" alt="SPNKDL Spotify track view with artwork, metadata, and tagged MP3 download" width="100%" /></td>
-    <td width="30%"><img src="screenshots/spotify-mobile-track.png" alt="SPNKDL Spotify track view on mobile" width="100%" /></td>
+    <td width="30%"><img src="screenshots/spotify-mobile-track-iphone-18-pro-max.png" alt="SPNKDL Spotify track view on mobile" width="100%" /></td>
   </tr>
   <tr>
     <td align="center">Track view on desktop</td>
