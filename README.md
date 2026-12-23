@@ -10,6 +10,8 @@ Hi, I'm the developer behind SPNKDL. I built SPNKDL independently because I want
 
 The Spotify downloader is focused on public metadata, clear track information, and preparing tagged MP3 files for supported public tracks.
 
+SPNKDL is a web-based, browser-based online tool. It is free and ad-free, with no sign-up, no account, and nothing to install.
+
 ## Spotify Downloader features
 
 - **Search Spotify:** search for tracks, artists, albums, and playlists directly inside the page.
@@ -89,5 +91,6 @@ Only download content you own or have permission to use, and follow the terms of
 - SPNKDL Home: [https://spnkdl.qd.je/](https://spnkdl.qd.je/)
 - SPNKDL Songlink: [https://spnkdl.qd.je/songlink/](https://spnkdl.qd.je/songlink/)
 - Feedback and contact: [https://spnkdl.qd.je/contact/](https://spnkdl.qd.je/contact/)
+- Support SPNKDL on Ko-fi: [https://ko-fi.com/SPNKDL](https://ko-fi.com/SPNKDL)
 
 Built independently. Free, ad-free, and made for the browser.
