@@ -36,9 +36,9 @@
 
 ## Showcase
 
-<a href="assets/spnkdl-showcase.mp4"><img src="assets/spnkdl-showcase-poster.png" alt="Watch the SPNKDL 30-second showcase video" width="100%" /></a>
+https://github.com/user-attachments/assets/008e71be-097c-459a-b669-f74727d2f2a1
 
-▶️ **[Watch the 30-second showcase video](assets/spnkdl-showcase.mp4)** — Watch the Spotify Downloader in action alongside YouTube Downloader and Songlink in one 30-second tour.
+▶️ **SPNKDL 30-second showcase** — Watch the Spotify Downloader in action alongside YouTube Downloader and Songlink. Prefer a file? [Download the MP4](assets/spnkdl-showcase.mp4).
 
 ## About SPNKDL
 
