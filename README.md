@@ -34,6 +34,12 @@
   <a href="https://spnkdl.qd.je/spotify-downloader/?utm_source=github&utm_medium=repo&utm_campaign=spotify_downloader"><strong>Try the SPNKDL Spotify Downloader</strong></a> | <a href="https://spnkdl.qd.je/?utm_source=github&utm_medium=repo&utm_campaign=spotify_downloader">SPNKDL Home</a> | <a href="https://spnkdl.qd.je/songlink/?utm_source=github&utm_medium=repo&utm_campaign=spotify_downloader">SPNKDL Songlink</a>
 </p>
 
+## Showcase
+
+<a href="assets/spnkdl-showcase.mp4"><img src="assets/spnkdl-showcase-poster.png" alt="Watch the SPNKDL 30-second showcase video" width="100%" /></a>
+
+▶️ **[Watch the 30-second showcase video](assets/spnkdl-showcase.mp4)** — Watch the Spotify Downloader in action alongside YouTube Downloader and Songlink in one 30-second tour.
+
 ## About SPNKDL
 
 Hi, I'm the developer behind SPNKDL. I built SPNKDL independently because I wanted a cleaner way to work with public music links without ad-heavy pages, popups, forced accounts, or unclear download options.
